@@ -97,7 +97,7 @@ final class LoggerHook implements AfterMethodCallAnalysisInterface
             'debug',
         ];
 
-        if (! in_array($methodName, $allowedMethods)) {
+        if (! in_array($methodName, $allowedMethods, true)) {
             return;
         }
 
